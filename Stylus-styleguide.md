@@ -119,12 +119,12 @@ The first one must be used as a css property value and with **parenthesis syntax
 ```
 
 ## Sections and media queries
-Create a stylus file inside /styl/sections/ for every nunjucks file you create in /templates/sections/.
+Create a stylus file inside src/styl/sections/ for every nunjucks file you create in src/templates/sections/.
 Try to avoid media queries inside code blocks, and instead add all your media queries at the end of the file.
 
 ```
 /* index.styl */
-// You can do it, but it'd be better if you don't
+// DO
 .element
   color white
 ...
@@ -137,12 +137,35 @@ Try to avoid media queries inside code blocks, and instead add all your media qu
 
 ```
 /* index.styl */
-// Do
+// You can do it, but it'd be better if you don't
 .element
   color white
   
   @media screen and (max-width: 600px)
     color black
+```
+
+If for any reason your media queries become too long, you can write them in a different file. If you do this, you should create a third subfolder inside src/styl/ called responsive.
+
+```
+src/
+  styl/
+    partials/
+    responsive/
+    sections/
+```
+Then, you have to import that file inside main.styl
+
+```
+@import 'vars'
+@import 'mixins'
+@import 'fonts'
+@import 'utils'
+
+@import 'base'
+
+import_tree('./sections')
+import_tree('./responsive')
 ```
 
 ## The remify() trick
