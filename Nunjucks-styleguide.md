@@ -10,7 +10,7 @@ Blocks are used inside base.njk to indicate where to locate dynamic content that
 * **title**: Section's title
 * **content**: Where the content of the section is placed
 * **js_libs_config**: When, for any reason, you need to add some js code that is used by external libraries to change their behavior, and that needs to be different for every section, you can add that code here.
-* **js_project_config**: Similar to the previos block, but to configure the project's scripts. It's important to separate both configurations as the project's configuration may depend on the final libraries scripts. Both js_libs_config and js_project_config blocks can be used in a similar way as extra_css.
+* **js_project_config**: Similar to the previos block, but to configure the project's scripts. It's important to separate both configurations as the project's configuration may depend on the final libraries scripts. Both js_libs_config and js_project_config blocks can be used in a similar way than extra_css.
 * **js_inline**: Any other inline script that you may need.
 
 These imports and js blocks should be rarely used and instead you should place most of your js code in .js files.
