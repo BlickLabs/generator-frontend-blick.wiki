@@ -86,7 +86,7 @@ Additionally, add a breakline after the last declared property of a block:
 ```
 
 ## Variables
-All variables should be declared inside **vars.styl** file and start with a $ symbol.
+All variables should be declared inside **vars.styl** file and start with the $ symbol.
 
 ## Mixins
 Mixins are declared with the following syntax:
