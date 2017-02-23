@@ -13,7 +13,7 @@ Blocks are used inside base.njk to indicate where to locate dynamic content that
 * **js_project_config**: Similar to the previos block, but to configure the project's scripts. It's important to separate both configurations as the project's configuration may depend on the final libraries scripts. Both js_libs_config and js_project_config blocks can be used in a similar way to extra_css.
 * **js_inline**: Any other inline script that you may need.
 
-These imports and js blocks should be rarely used and instead you should place most of your js code in .js files.
+These js blocks should be rarely used and instead you should place most of your js code in .js files.
 
 ## Conditions
 Nunjucks provides two ways to write conditions when they have simple string results, such as the text to use inside a class html attribute.
