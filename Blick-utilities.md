@@ -40,7 +40,7 @@ But this logic won't work unless you pay attention to the styles declared in src
 
 There are 6 important things to notice in this code:
 * The form **action** attriute: Even though the form is submitted via AJAX, you shouldn't declare the destination url in your javascript files. Instead, use the default action attribute as if you were using a normal form.
-* The **input-wrapper** div: As jquery validator will add label tags after each field, it is usually useful to wrap your inputs inside a div tag. input-wrapper is a suggested name, but you can name it whatever you want, and even use some framework classes like bootstrap's form-control).
+* The **input-wrapper** div: As jquery validator will add label tags after each field, it is usually useful to wrap your inputs inside a div tag. input-wrapper is a suggested name, but you can name it whatever you want, and even use some framework classes (like bootstrap's form-control).
 * The **form-message** div: This div will contain the error/success messages after the ajax request. This message should always be between the inputs and the submit button.
 * The **button-wrapper** div: This is necessary to make the loader appear/disappear dynamically. Notice that, while input-wrapper is a suggested class name, button-wrapper is obligatory.
 * The whole **loader** block. We use loaders.css to create the animation, and this code is required.
