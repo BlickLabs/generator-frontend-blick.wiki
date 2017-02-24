@@ -28,7 +28,7 @@ Altough stylus has its own syntax, which is a bit different from the pure css on
 ```
 
 ## Indentation and breaklines
-If you decided to use the stylus syntax, indentation is obligatory (you will have compilation errors if you don't indent your code properly), but if you chose the css one, this is not necessary. However, to keep your code legible you have to indent your code, whatever syntax you prefer to use. The prefered indentation is 2 spaces.
+If you decided to use the stylus syntax, indentation is obligatory (you will have compilation errors if you don't indent your code properly), but if you chose the css one, this is not necessary. However, to keep your code legible you have to indent it, whatever syntax you prefer to use. The prefered indentation is 2 spaces.
 
 ```
 // Do
@@ -154,7 +154,7 @@ src/
     responsive/
     sections/
 ```
-Then, you have to import that file inside main.styl
+Then, you have to import that folder inside main.styl
 
 ```
 @import 'vars'
