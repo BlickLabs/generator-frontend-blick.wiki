@@ -12,7 +12,7 @@ Unfortunately, this menu still requires some configuration to work properly.
 * Once that you have found the optimal resolution, you need to edit both src/styl/partials/navbar.styl and src/js/menu.js to set that resolution inside media the proper media query.
 
 ## AJAX forms
-Because we value user's time, we like to make all our form submissions asynchronous. This have led us to implement a loder system (because we don't want users to think the form is not being submitted while after they clicked the submit button). You can find the js logic that makes this possible inside src/js/app.js. This file tells jquery validator what to do with the form's DOM if the request failed or succedded, the data is not valid, and while the data is being sent.
+Because we value user's time, we like to make all our form submissions asynchronous. This have led us to implement a loder system (because we don't want users to think the form is not being submitted after they clicked the submit button). You can find the js logic that makes this possible inside src/js/app.js. This file tells jquery validator what to do with the form's DOM if the request failed or succedded, the data is not valid, and while the data is being sent.
 
 But this logic won't work unless you pay attention to the styles declared in src/styl/base.styl (from line 34 to line 86) and the following html structure:
 
