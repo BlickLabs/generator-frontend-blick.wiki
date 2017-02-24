@@ -17,7 +17,7 @@ Because we value user's time, we like to make all our form submissions asynchron
 But this logic won't work unless you pay attention to the styles declared in src/styl/base.styl (from line 34 to line 86) and the following html structure:
 
 ```
-<form action=".">
+<form id="my-form" action=".">
   <div class="input-wrapper">
     <input id="form-name" type="text" name="name">
   </div>
@@ -44,3 +44,15 @@ There are 6 important things to notice in this code:
 * The **form-message** div: This div will contain the error/success messages after the ajax request. This message should always be between the inputs and the submit button.
 * The **button-wrapper** div: This is necessary to make the loader appear/disappear dynamically. Notice that, while input-wrapper is a suggested class name, button-wrapper is obligatory.
 * The whole **loader** block. We use loaders.css to create the animation, and this code is required.
+
+Finally, you have to validate this form using jquery-validation. Add the rules inside src/js/validations.js
+
+```
+(function () {
+  $('#my-form').validate({
+    rules: {
+      ...
+    }
+  });
+})();
+```
