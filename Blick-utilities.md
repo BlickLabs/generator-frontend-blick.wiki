@@ -9,7 +9,7 @@ Unfortunately, this menu still requires some configuration to work properly.
 
 * Firstly, you need to modify src/styl/partials/navbar.styl to customize the colours, margins and sizes of the elements (all the lines that need to be modified are commented with // Change).
 * You need to manually find the optimal resolution for this change to happen, by using your developer tools.
-* Once that you have found the optimal resolution, you need to edit both src/styl/partials/navbar.styl and src/js/menu.js to set that resolution inside media the proper media query.
+* Once that you have found the optimal resolution, you need to edit both src/styl/partials/navbar.styl and src/js/menu.js to set that resolution inside the proper media query.
 
 ## AJAX forms
 Because we value user's time, we like to make all our form submissions asynchronous. This have led us to implement a loder system (because we don't want users to think the form is not being submitted after they clicked the submit button). You can find the js logic that makes this possible inside src/js/app.js. This file tells jquery validator what to do with the form's DOM if the request failed or succedded, the data is not valid, and while the data is being sent.
