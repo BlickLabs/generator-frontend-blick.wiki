@@ -171,8 +171,8 @@ import_tree('./responsive')
 ## The remify() trick
 In order to reduce the amount of code related to responsive styles, you can (and should) use the remify() mixin included in this generator. It will scale all font-sizes at certain breakpoints (you can see them inside base.styl). There are just two exceptions where you should use a pixel based font-size, since they will look too big or too small in mobile devices:
 
-* If the font-size is less than 12px
-* If the font-size is greater than 38px
+* If the font-size is smaller than 12px
+* If the font-size is bigger than 38px
 
 For both cases, you will need to modify the font-size manually using a media query (however, you can use remify() in that media query so that you just have to change the size once and not twice or more).
 
