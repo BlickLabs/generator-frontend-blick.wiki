@@ -178,7 +178,7 @@ For both cases, you will need to modify the font-size manually using a media que
 
 If, for any reason, the calculated size doesn't look well, you will have to modify it manually.
 
-## Inputs' padding
+## Inputs padding
 Since the padding of input elements should look proportional to the text inside it, you should never use pixel based paddings (you'd need to modify them manually). Instead, use **em** units. You can also use the remify() mixin, but you have to be careful with the exceptions mentioned in the previous section.
 
 Additionally, you can use this method with a lot of paddings and margins (but not all of them) to avoid writing lots of media queries.
