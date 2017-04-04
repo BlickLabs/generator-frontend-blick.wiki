@@ -168,18 +168,35 @@ import_tree('./sections')
 import_tree('./responsive')
 ```
 
-## The remify() trick
-In order to reduce the amount of code related to responsive styles, you can (and should) use the remify() mixin included in this generator. It will scale all font-sizes at certain breakpoints (you can see them inside base.styl). There are just two exceptions where you should use a pixel based font-size, since they will look too big or too small in mobile devices:
+## remify & rfont-size
+In order to reduce the amount of code related to responsive styles, you can (and should) either the remify() or the rfont-size() mixins included in this generator. 
 
-* If the font-size is smaller than 12px
-* If the font-size is bigger than 38px
+remify() will scale the font-size at certain breakpoints (you can see them inside base.styl) and it's useful for titles and subtitles. Note that the value that you pass to the mixin is a plain number without any unit. The calculated sizes don't usually look well in the following two cases, as they may look too small or too big:
 
-For both cases, you will need to modify the font-size manually using a media query (however, you can use remify() in that media query so that you just have to change the size once and not twice or more).
+* If the original font-size is smaller than 17px
+* If the original font-size is bigger than 40px
 
-If, for any reason, the calculated size doesn't look well, you will have to modify it manually.
+For this reason, rfont-size() is a better option for paragraphs and subtitles that are smaller than 17px. The sintax for this mixin is (you can use either parenthesis or css-alike syntax):
+
+```
+r-font-size(baseSize, mediaSize, newSize, [useMin = false])
+```
+
+* baseSize: Original font-size that is used in the design you have to adapt.
+* mediaSize: Breakpoint (screen size) from which it's necessary to change the font-size
+* newSize: Font-size to use after the breakpoint is reached
+* useMin (default: false): It specifies if your implementation is considered mobile-first or not. If true, the breakpoint will use a min-width condition. If false, max-width will be used instead.
+
+Note that, if you consider it necessary, you can use remify() units for both baseSize and newSize parameters.
 
 ## Inputs padding
-Since the padding of input elements should look proportional to the text inside it, you should never use pixel based paddings (you'd need to modify them manually). Instead, use **em** units. You can also use the remify() mixin, but you have to be careful with the exceptions mentioned in the previous section.
+Since the padding of input elements should look proportional to the text inside it, you should never use pixel based paddings (you'd need to modify them manually). Instead, use **em** units. This can be done by using the unit() stylus function with the following syntax (note that pixelBasedPadding and pixelBaseFontSize are plain numbers without any unit):
+
+```
+padding unit(pixelBasedPadding/pixelBaseFontSize, 'em')
+```
+
+You can also use the remify() mixin, but you have to be careful with the exceptions mentioned in the previous section.
 
 Additionally, you can use this method with a lot of paddings and margins (but not all of them) to avoid writing lots of media queries.
 
